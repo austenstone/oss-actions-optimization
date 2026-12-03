@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-02T16:02:53.866Z",
+  "syncedAt": "2026-12-03T16:03:04.110Z",
   "prs": {
     "payloadcms/payload#18663": {
       "status": "open",
@@ -47,9 +47,9 @@
       "mergedAt": "2026-10-18T20:35:59Z"
     },
     "microsoft/aspire#20914": {
-      "status": "open",
-      "review": null,
-      "mergedAt": null
+      "status": "merged",
+      "review": "approved",
+      "mergedAt": "2026-12-03T06:29:39Z"
     },
     "DataDog/system-tests#8025": {
       "status": "closed",

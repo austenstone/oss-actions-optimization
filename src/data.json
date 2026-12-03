@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T16:02:47Z",
+  "updated": "2026-12-03T16:02:46Z",
   "skill": "https://github.com/austenstone/.copilot/tree/main/plugins/actions/skills/actions-optimization",
   "findings": [
     {
@@ -163,7 +163,7 @@
       "fix": "Allow two blind reruns instead of three. The third rerun rescued only 8 of 63 runs (13%), and dropping it turns deterministic failures red about 9 minutes sooner.",
       "measured": "Oct 4 to 11: 58 of 599 CI runs reached attempt 4 and 46 still failed. In 8 of 9 sampled runs, the same jobs failed on every attempt.",
       "estimatedMinPerWeek": 1000,
-      "note": "About 8 PRs a week will need a manual rerun. Rebased on 2026-11-13 onto upstream's split PR and main rerun policies; awaiting review.",
+      "note": "About 8 PRs a week will need a manual rerun. Approved and merged by a maintainer on 2026-12-03.",
       "pr": 20914
     },
     {
