@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T16:02:46Z",
+  "updated": "2026-12-07T17:52:48Z",
   "skill": "https://github.com/austenstone/.copilot/tree/main/plugins/actions/skills/actions-optimization",
   "findings": [
     {
@@ -347,7 +347,7 @@
     {
       "repo": "googleapis/google-cloud-java",
       "workflow": ".github/workflows/ci.yaml",
-      "status": "pr",
+      "status": "fixed",
       "pr": 14638,
       "title": "Add a 45-minute timeout to split-units jobs",
       "pattern": "Jobs hung to the 6h limit",
@@ -355,7 +355,8 @@
       "fix": "A 45-minute timeout on split-units.",
       "measured": "Sep 27 to Oct 10: ~6.1k min/week in hung jobs.",
       "estimatedMinPerWeek": 6100,
-      "note": "CLA signed and green. Waiting on two Google maintainer approvals."
+      "note": "A maintainer shipped the same fix more broadly: a 90-minute cap on every ci.yaml job. Our PR was closed as superseded.",
+      "fixedBy": 15364
     },
     {
       "repo": "cloudamqp/lavinmq",
